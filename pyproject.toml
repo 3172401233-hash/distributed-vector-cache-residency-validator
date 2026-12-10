@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vector-residency-validator"
+version = "1.0.0"
+description = "Deterministic validator for generation-pinned distributed vector index residency and cache coherence"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["vector_residency_validator*"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"
